@@ -8,6 +8,7 @@ on:
 jobs:
   build:
     name: Build and analyze
+    if: github.repository == vars.SONAR_REPOSITORY
     runs-on: ubuntu-latest
     permissions:
       contents: read
